@@ -142,6 +142,12 @@ function initFormValidation() {
                     firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
                     firstError.focus();
                 }
+            } else if (typeof gtag !== 'undefined') {
+                // Record the enquiry in GA4 so leads can be measured
+                gtag('event', 'generate_lead', {
+                    'form_location': window.location.pathname,
+                    'transport_type': 'beacon'
+                });
             }
         });
 
@@ -288,3 +294,15 @@ function getCookie(name) {
     if (parts.length === 2) return parts.pop().split(';').shift();
     return null;
 }
+
+/**
+ * Track phone and email clicks as enquiries in GA4
+ */
+document.addEventListener('click', function (e) {
+    const link = e.target.closest ? e.target.closest('a[href^="tel:"], a[href^="mailto:"]') : null;
+    if (!link || typeof gtag === 'undefined') return;
+    gtag('event', link.getAttribute('href').indexOf('tel:') === 0 ? 'phone_click' : 'email_click', {
+        'link_location': window.location.pathname,
+        'transport_type': 'beacon'
+    });
+});

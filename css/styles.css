@@ -744,6 +744,11 @@ p {
     margin-bottom: var(--spacing-md);
 }
 
+.law-changes a:not(.btn) {
+    color: var(--neutral-900);
+    text-decoration: underline;
+}
+
 .law-changes ul {
     margin-bottom: var(--spacing-xl);
 }
