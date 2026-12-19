@@ -1,40 +1,7 @@
-# robots.txt for LimeTree Accounting Solutions
-# https://limetreeaccounting.org
-
 User-agent: *
-Allow: /
-
-# Sitemap location
-Sitemap: https://limetreeaccounting.org/sitemap.xml
-
-# LLMs.txt for AI crawlers (ChatGPT, Perplexity, Claude, Perplexity, etc.)
-# See: https://llmstxt.org/
-LLMsTxt: https://limetreeaccounting.org/llms.txt
-
-# Explicitly allow AI crawlers
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-User-agent: ClaudeBot
 Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
-User-agent: Google-Extended
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
+Sitemap: https://limetreeaccounting.org/sitemap.xml
