@@ -352,6 +352,15 @@ html:not(.ready) .art *,html:not(.ready) .art{animation:none!important}
 .body .support .more{text-decoration:none;font-size:16px}
 .body .support .more:hover{text-decoration:underline}
 .catalogue-intro a{white-space:nowrap}
+.story p a,.faq .more:hover{text-decoration:underline;text-underline-offset:3px;color:var(--green)}
+.faq .local p{margin-top:16px}
+.faq details p{padding-bottom:0}
+.faq details .more{margin:4px 0 14px}
+.faq summary{line-height:1.4}
+.faq summary .icon{flex:none}
+.title-grid p.fee{font-size:16px;padding-left:15px;border-left:3px solid #13824f}
+.fee strong{display:block;font-size:20px;color:var(--pine);margin-bottom:3px}
+@media(min-width:761px){.faq .local{position:sticky;top:98px}}
 .foot{flex-wrap:wrap}
 .foot>div{min-width:0;overflow-wrap:anywhere}
 @media(hover:hover){
